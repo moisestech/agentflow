@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/advanced/page": "/advanced",
+  "/community/page": "/community",
+  "/enterprise/page": "/enterprise",
+  "/intermediate/page": "/intermediate",
+  "/beginner/page": "/beginner",
+  "/page": "/",
+  "/resources/page": "/resources",
+  "/workshops/bootcamps/page": "/workshops/bootcamps",
+  "/workshops/programs/page": "/workshops/programs",
+  "/workshops/quick/page": "/workshops/quick"
+}

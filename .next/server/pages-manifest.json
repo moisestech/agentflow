@@ -1,0 +1,17 @@
+{
+  "/AboutPage": "pages/AboutPage.html",
+  "/AdvancedPage": "pages/AdvancedPage.html",
+  "/BeginnerPage": "pages/BeginnerPage.html",
+  "/EnterprisePage": "pages/EnterprisePage.html",
+  "/HomePage": "pages/HomePage.html",
+  "/CommunityPage": "pages/CommunityPage.html",
+  "/IntermediatePage": "pages/IntermediatePage.html",
+  "/ResourcesPage": "pages/ResourcesPage.html",
+  "/WorkshopsBootcampsPage": "pages/WorkshopsBootcampsPage.html",
+  "/WorkshopsProgramsPage": "pages/WorkshopsProgramsPage.html",
+  "/WorkshopsQuickPage": "pages/WorkshopsQuickPage.html",
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/404": "pages/404.html"
+}

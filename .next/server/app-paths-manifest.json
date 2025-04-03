@@ -1,0 +1,14 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/advanced/page": "app/advanced/page.js",
+  "/community/page": "app/community/page.js",
+  "/enterprise/page": "app/enterprise/page.js",
+  "/intermediate/page": "app/intermediate/page.js",
+  "/beginner/page": "app/beginner/page.js",
+  "/page": "app/page.js",
+  "/resources/page": "app/resources/page.js",
+  "/workshops/bootcamps/page": "app/workshops/bootcamps/page.js",
+  "/workshops/programs/page": "app/workshops/programs/page.js",
+  "/workshops/quick/page": "app/workshops/quick/page.js"
+}

@@ -1,0 +1,175 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/AboutPage",
+      "regex": "^/AboutPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/AboutPage(?:/)?$"
+    },
+    {
+      "page": "/AdvancedPage",
+      "regex": "^/AdvancedPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/AdvancedPage(?:/)?$"
+    },
+    {
+      "page": "/BeginnerPage",
+      "regex": "^/BeginnerPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/BeginnerPage(?:/)?$"
+    },
+    {
+      "page": "/CommunityPage",
+      "regex": "^/CommunityPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/CommunityPage(?:/)?$"
+    },
+    {
+      "page": "/EnterprisePage",
+      "regex": "^/EnterprisePage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/EnterprisePage(?:/)?$"
+    },
+    {
+      "page": "/HomePage",
+      "regex": "^/HomePage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/HomePage(?:/)?$"
+    },
+    {
+      "page": "/IntermediatePage",
+      "regex": "^/IntermediatePage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/IntermediatePage(?:/)?$"
+    },
+    {
+      "page": "/ResourcesPage",
+      "regex": "^/ResourcesPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/ResourcesPage(?:/)?$"
+    },
+    {
+      "page": "/WorkshopsBootcampsPage",
+      "regex": "^/WorkshopsBootcampsPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/WorkshopsBootcampsPage(?:/)?$"
+    },
+    {
+      "page": "/WorkshopsProgramsPage",
+      "regex": "^/WorkshopsProgramsPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/WorkshopsProgramsPage(?:/)?$"
+    },
+    {
+      "page": "/WorkshopsQuickPage",
+      "regex": "^/WorkshopsQuickPage(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/WorkshopsQuickPage(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/advanced",
+      "regex": "^/advanced(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/advanced(?:/)?$"
+    },
+    {
+      "page": "/beginner",
+      "regex": "^/beginner(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/beginner(?:/)?$"
+    },
+    {
+      "page": "/community",
+      "regex": "^/community(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/community(?:/)?$"
+    },
+    {
+      "page": "/enterprise",
+      "regex": "^/enterprise(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/enterprise(?:/)?$"
+    },
+    {
+      "page": "/intermediate",
+      "regex": "^/intermediate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/intermediate(?:/)?$"
+    },
+    {
+      "page": "/resources",
+      "regex": "^/resources(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/resources(?:/)?$"
+    },
+    {
+      "page": "/workshops/bootcamps",
+      "regex": "^/workshops/bootcamps(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/workshops/bootcamps(?:/)?$"
+    },
+    {
+      "page": "/workshops/programs",
+      "regex": "^/workshops/programs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/workshops/programs(?:/)?$"
+    },
+    {
+      "page": "/workshops/quick",
+      "regex": "^/workshops/quick(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/workshops/quick(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "RSC",
+    "varyHeader": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch",
+    "prefetchHeader": "Next-Router-Prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "Next-Router-Segment-Prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "rewrites": []
+}
